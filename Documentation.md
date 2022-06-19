@@ -1,4 +1,4 @@
-# Textify()
+# textify()
 
 Returns a promise that resolves with the "textified" image
 
